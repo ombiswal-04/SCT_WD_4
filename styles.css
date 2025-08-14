@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #5c258d, #4389a2);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 40px;
+}
+
+.wrapper {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 12px;
+    width: 400px;
+    backdrop-filter: blur(6px);
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.form-area {
+    display: flex;
+    gap: 6px;
+}
+
+.form-area input, .form-area button {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+#taskText {
+    flex: 2;
+}
+
+#taskTime {
+    flex: 1.2;
+}
+
+#createTask {
+    background: #ffb400;
+    color: #000;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+ul {
+    list-style: none;
+    margin-top: 18px;
+}
+
+li {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-actions {
+    display: flex;
+    gap: 6px;
+}
+
+button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-done {
+    background: #4caf50;
+    color: white;
+}
+
+.btn-edit {
+    background: #2196f3;
+    color: white;
+}
+
+.btn-remove {
+    background: #e74c3c;
+    color: white;
+}
+
+.is-done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
